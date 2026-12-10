@@ -9,8 +9,9 @@ const app = express();
 const port = process.env.PORT || 5000;
 
 const allowedOrigins = [
-  'http://localhost:5173', // Vite Local
-  'http://localhost:5000', // Server Local
+  'http://localhost:5173',
+  'http://localhost:5000',
+  'https://file-tranfer-web-interface.onrender.com',
 ];
 
 // Configure CORS
