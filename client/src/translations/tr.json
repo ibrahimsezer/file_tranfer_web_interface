@@ -1,8 +1,8 @@
 {
   "common": {
     "title": "Güvenli Dosya Transferi",
-    "tagline": "Tek Kullanımlık Kasa",
-    "subtitle": "Dosyalarınızı tek kullanımlık güvenli kod ile anında paylaşın veya teslim alın",
+    "tagline": "Uçtan Uca Şifreli Kasa",
+    "subtitle": "Dosyalarınızı tarayıcıda AES-256-GCM ile şifreleyerek tek kullanımlık kod ile güvenle paylaşın",
     "backToHome": "← Ana Sayfa",
     "nav": {
       "home": "Ana Sayfa"
@@ -13,68 +13,90 @@
   },
   "home": {
     "features": {
+      "e2ee": "AES-256-GCM Uçtan Uca Şifreleme",
       "singleUse": "Tek Kullanımlık Kod",
-      "autoDelete": "1 Saatte Otomatik Silme",
+      "autoDelete": "1 Saatte Otomatik İmha",
       "maxSize": "100 MB'a Kadar"
     },
     "upload": {
       "title": "Dosya Yükle",
-      "description": "Dosyanızı potaya bırakın, 8 haneli tek kullanımlık kasa kodunuzu anında oluşturun.",
-      "cta": "Yüklemeye Başla"
+      "description": "Dosyanızı potaya bırakın; tarayıcıda şifrelensin ve 12 haneli sıfır-bilgi (zero-knowledge) kodunuz oluşsun.",
+      "cta": "Güvenli Yüklemeye Başla"
     },
     "download": {
       "title": "Dosya İndir",
-      "description": "Size paylaşılan 8 haneli kodu girin ve dosyanızı güvenle cihazınıza indirin.",
-      "cta": "Kod ile İndir"
+      "description": "Size paylaşılan 12 haneli şifreyi girin; dosya cihazınızda yerel olarak çözülüp indirilsin.",
+      "cta": "Kod ile Kasayı Aç"
     }
   },
   "upload": {
-    "badge": "Tek Kullanımlık Güvenli Yükleme",
+    "badge": "Sıfır-Bilgi (Zero-Knowledge) AES-256-GCM",
     "title": "Dosya Yükle",
-    "subtitle": "Dosyanızı potaya sürükleyip bırakın ve tek kullanımlık şifrenizi alın",
+    "subtitle": "Dosyanız cihazınızdan çıkmadan şifrelenir; sunucu ne dosya adını ne de içeriği görebilir",
     "dropzone": {
       "title": "Dosya seçmek için tıklayın",
       "or": "veya",
       "dragDrop": "potaya sürükleyip bırakın",
       "dropNow": "Bırakın, sayı olsun!",
-      "swish": "Sayı! Dosya Hazır",
+      "swish": "Sayı! Şifrelemeye Hazır",
       "supports": "Desteklenenler: Resimler, Videolar, Ses, PDF ve Belgeler",
       "maxSize": "Maksimum dosya boyutu: 100 MB"
     },
+    "passphraseToggle": "Ek Güvenlik Parolası Ekle (İsteğe Bağlı)",
+    "passphraseHint": "İkinci koruma katmanı: alıcının hem 12 haneli koda hem de bu parolaya ihtiyacı olur.",
+    "passphrasePlaceholder": "En az 4 karakterli ek parola girin",
+    "passphraseProtectedTag": "Ek Parola Korumalı",
     "selected": "Seçilen",
     "type": "Tür",
     "size": "Boyut",
-    "button": "Dosyayı Yükle ve Kod Oluştur",
-    "uploading": "Yükleniyor...",
-    "success": "Dosyanız kasaya eklendi! Bu tek kullanımlık kodu alıcıyla paylaşın.",
+    "button": "Şifrele, Yükle ve Kod Oluştur",
+    "encrypting": "Tarayıcıda şifreleniyor...",
+    "uploading": "Şifreli paket aktarılıyor...",
+    "clientSideEncryptionNote": "Dosya içeriği ve dosya adı tarayıcınızda AES-256-GCM ile şifrelenir; şifre anahtarı sunucuya hiç gönderilmez.",
+    "zeroKnowledgeNote": "Bu kod yalnızca sizde bulunur. Sunucu dosyayı çözemez.",
+    "success": "Dosyanız şifrelenerek kasaya kilitlendi! Bu tek kullanımlık kodu alıcıyla paylaşın.",
     "codeReadyTitle": "Tek Kullanımlık Şifreniz Hazır",
     "singleUseTag": "1 Kez İndirilebilir",
-    "expiresHint": "1 saat sonra otomatik silinir",
+    "expiresHint": "1 saat sonra otomatik imha edilir",
     "copyCode": "Kodu Kopyala",
     "copied": "Kopyalandı!",
     "uploadAnother": "Yeni Dosya Yükle",
     "error": {
       "noFile": "Lütfen önce bir dosya seçin",
+      "invalidType": "Bu dosya türü desteklenmiyor. İzin verilenler: Resim, Video, Ses, PDF ve Belgeler.",
+      "tooLarge": "Dosya boyutu çok büyük. Maksimum 100 MB yükleyebilirsiniz.",
+      "shortPassphrase": "Ek güvenlik parolası en az 4 karakter olmalıdır.",
+      "cryptoUnavailable": "Tarayıcınız Web Crypto API'yi desteklemiyor veya güvenli HTTPS bağlantısında değilsiniz.",
+      "rateLimited": "Çok fazla yükleme isteği gönderdiniz. Lütfen bir süre bekleyip tekrar deneyin.",
       "serverError": "Sunucuya bağlanılamıyor. Lütfen bağlantınızı kontrol edin."
     },
-    "code": "Tek Kullanımlık Şifre"
+    "code": "12 Haneli Kasa Kodu"
   },
   "download": {
-    "badge": "Tek Kullanımlık Kasa Erişimi",
+    "badge": "Yerel AES-256-GCM Şifre Çözme",
     "title": "Dosya İndir",
-    "subtitle": "Paylaşılan 8 haneli şifreyi girerek dosyanızı anında teslim alın",
+    "subtitle": "12 haneli şifreyi girin; dosyanız bütünlüğü doğrulanarak tarayıcınızda çözülsün",
     "form": {
-      "label": "8 Haneli Şifre",
+      "label": "12 Haneli Kasa Kodu",
       "placeholder": "Dosya kodunu girin"
     },
     "paste": "Yapıştır",
     "clear": "Temizle",
-    "caseSensitiveHint": "Kod büyük/küçük harfe duyarlıdır. İndirme sonrası dosya sunucudan silinir.",
+    "cancel": "İptal",
+    "caseSensitiveHint": "Kod büyük/küçük harfe duyarlıdır. İndirme başladığı anda dosya sunucudan güvenli biçimde silinir.",
+    "passphraseRequiredTitle": "Ek Güvenlik Parolası Gerekli",
+    "passphraseRequiredHint": "Şifreli paket cihazınıza alındı ve sunucudan silindi. Dosyayı yerel olarak çözmek için göndericinin belirlediği parolayı girin.",
+    "unlockPassphraseButton": "Parola ile Çöz ve İndir",
     "button": "Kasayı Aç ve İndir",
-    "downloading": "İndiriliyor...",
-    "success": "Dosya başarıyla indirildi ve güvenlik gereği sunucudan temizlendi!",
+    "downloading": "Şifreli paket alınıyor...",
+    "decrypting": "AES-256-GCM ile şifre çözülüyor...",
+    "success": "Dosya bütünlüğü doğrulandı, yerel olarak çözüldü ve sunucudan kalıcı olarak imha edildi!",
     "error": {
-      "noCode": "Lütfen önce bir kod girin",
+      "noCode": "Lütfen 12 haneli kodun tamamını girin",
+      "noPassphrase": "Lütfen ek güvenlik parolasını girin",
+      "wrongPassphrase": "Parola hatalı! Şifreli paket hâlâ bellekte, tekrar deneyebilirsiniz.",
+      "integrityFailed": "Şifre çözme veya bütünlük doğrulaması başarısız oldu. Kodu kontrol edin.",
+      "rateLimited": "Çok fazla deneme yapıldı. Brute-force koruması nedeniyle lütfen biraz bekleyin.",
       "invalid": "Geçersiz kod veya dosya zaten indirilmiş / süresi dolmuş",
       "generic": "Dosya indirilirken hata oluştu. Lütfen tekrar deneyin."
     }

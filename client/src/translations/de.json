@@ -1,8 +1,8 @@
 {
   "common": {
     "title": "Sichere Dateiübertragung",
-    "tagline": "Einmal-Tresor",
-    "subtitle": "Dateien sofort mit einem sicheren Einmalcode teilen oder abrufen",
+    "tagline": "Zero-Knowledge-Tresor",
+    "subtitle": "Dateien im Browser mit AES-256-GCM verschlüsseln und per Einmalcode teilen",
     "backToHome": "← Startseite",
     "nav": {
       "home": "Startseite"
@@ -13,68 +13,90 @@
   },
   "home": {
     "features": {
-      "singleUse": "Einmalcode",
+      "e2ee": "AES-256-GCM Ende-zu-Ende-Verschlüsselt",
+      "singleUse": "Atomarer Einmalcode",
       "autoDelete": "Auto-Löschung nach 1 Std.",
       "maxSize": "Bis zu 100 MB"
     },
     "upload": {
       "title": "Datei hochladen",
-      "description": "Datei in den Korb ziehen und sofort einen 8-stelligen Einmalcode erstellen.",
-      "cta": "Hochladen starten"
+      "description": "Datei in den Korb ziehen — sie wird lokal im Browser mit einem 12-stelligen Zero-Knowledge-Code verschlüsselt.",
+      "cta": "Verschlüsselt hochladen"
     },
     "download": {
       "title": "Datei herunterladen",
-      "description": "Geben Sie den 8-stelligen Code ein, um die geteilte Datei sicher abzurufen.",
-      "cta": "Mit Code abrufen"
+      "description": "Geben Sie den 12-stelligen Code ein, um die Datei lokal zu prüfen und zu entschlüsseln.",
+      "cta": "Mit Code entsperren"
     }
   },
   "upload": {
-    "badge": "Sicherer Einmal-Upload",
+    "badge": "Zero-Knowledge AES-256-GCM",
     "title": "Datei hochladen",
-    "subtitle": "Ziehen Sie Ihre Datei in den Korb, um einen Einmalcode zu erhalten",
+    "subtitle": "Verschlüsselung direkt im Browser — der Server sieht weder Schlüssel noch Dateinamen oder Inhalt",
     "dropzone": {
       "title": "Zum Auswählen klicken",
       "or": "oder",
       "dragDrop": "in den Korb ziehen",
       "dropNow": "Loslassen für den Treffer!",
-      "swish": "Treffer! Datei bereit",
+      "swish": "Treffer! Bereit zum Verschlüsseln",
       "supports": "Unterstützt: Bilder, Videos, Audio, PDF und Dokumente",
       "maxSize": "Maximale Dateigröße: 100 MB"
     },
+    "passphraseToggle": "Zusätzliches Passwort festlegen (Optional)",
+    "passphraseHint": "Zweiter Schutzfaktor: Empfänger benötigt sowohl den 12-stelligen Code als auch dieses Passwort.",
+    "passphrasePlaceholder": "Zusätzliches Passwort (mind. 4 Zeichen)",
+    "passphraseProtectedTag": "Passwortgeschützt",
     "selected": "Ausgewählt",
     "type": "Typ",
     "size": "Größe",
-    "button": "Hochladen & Code erstellen",
-    "uploading": "Wird hochgeladen...",
-    "success": "Datei erfolgreich hochgeladen! Teilen Sie diesen Einmalcode mit dem Empfänger.",
+    "button": "Verschlüsseln, Hochladen & Code erstellen",
+    "encrypting": "Wird im Browser verschlüsselt...",
+    "uploading": "Verschlüsseltes Paket wird übertragen...",
+    "clientSideEncryptionNote": "Dateiinhalt und Dateiname werden lokal per AES-256-GCM verschlüsselt. Der Schlüssel verlässt nie Ihren Browser.",
+    "zeroKnowledgeNote": "Nur Sie besitzen diesen Schlüssel. Der Server kann die Datei nicht entschlüsseln.",
+    "success": "Ihre Datei wurde verschlüsselt im Tresor gespeichert! Teilen Sie diesen Einmalcode mit dem Empfänger.",
     "codeReadyTitle": "Ihr Einmalcode ist bereit",
     "singleUseTag": "1× herunterladbar",
-    "expiresHint": "Wird nach 1 Stunde gelöscht",
+    "expiresHint": "Wird nach 1 Stunde sicher überschrieben",
     "copyCode": "Code kopieren",
     "copied": "Kopiert!",
     "uploadAnother": "Weitere Datei hochladen",
     "error": {
       "noFile": "Bitte wählen Sie zuerst eine Datei aus",
+      "invalidType": "Dateityp nicht unterstützt. Erlaubt: Bilder, Videos, Audio, PDF und Dokumente.",
+      "tooLarge": "Datei zu groß. Maximal 100 MB erlaubt.",
+      "shortPassphrase": "Das zusätzliche Passwort muss mindestens 4 Zeichen enthalten.",
+      "cryptoUnavailable": "Die Web Crypto API erfordert HTTPS oder localhost.",
+      "rateLimited": "Zu viele Uploads von Ihrer IP. Bitte warten Sie einen Moment.",
       "serverError": "Keine Verbindung zum Server möglich. Bitte prüfen Sie Ihre Verbindung."
     },
-    "code": "Einmalcode"
+    "code": "12-Stelliger Tresor-Code"
   },
   "download": {
-    "badge": "Einmal-Tresor Zugang",
+    "badge": "Lokale AES-256-GCM Entschlüsselung",
     "title": "Datei herunterladen",
-    "subtitle": "Geben Sie den 8-stelligen Code ein, um Ihre Datei herunterzuladen",
+    "subtitle": "Geben Sie den 12-stelligen Code ein, um die Datei lokal im Browser zu entschlüsseln",
     "form": {
-      "label": "8-Stelliger Code",
+      "label": "12-Stelliger Tresor-Code",
       "placeholder": "Geben Sie Ihren Dateicode ein"
     },
     "paste": "Einfügen",
     "clear": "Leeren",
-    "caseSensitiveHint": "Groß-/Kleinschreibung beachten. Nach dem Download wird die Datei gelöscht.",
+    "cancel": "Abbrechen",
+    "caseSensitiveHint": "Groß-/Kleinschreibung beachten. Beim Abruf wird die Datei sofort sicher vom Server gelöscht.",
+    "passphraseRequiredTitle": "Zusätzliches Passwort erforderlich",
+    "passphraseRequiredHint": "Das verschlüsselte Paket wurde geladen und vom Server gelöscht. Geben Sie das Passwort zum lokalen Entschlüsseln ein.",
+    "unlockPassphraseButton": "Entschlüsseln & Speichern",
     "button": "Tresor öffnen & herunterladen",
-    "downloading": "Wird heruntergeladen...",
-    "success": "Datei erfolgreich heruntergeladen und dauerhaft vom Server entfernt!",
+    "downloading": "Verschlüsseltes Paket wird geladen...",
+    "decrypting": "Entschlüsseln mit AES-256-GCM...",
+    "success": "Integrität bestätigt, lokal entschlüsselt und dauerhaft vom Server gelöscht!",
     "error": {
-      "noCode": "Bitte geben Sie zuerst einen Code ein",
+      "noCode": "Bitte geben Sie den vollständigen 12-stelligen Code ein",
+      "noPassphrase": "Bitte geben Sie das zusätzliche Passwort ein",
+      "wrongPassphrase": "Falsches Passwort. Das Paket bleibt im Speicher — bitte erneut versuchen.",
+      "integrityFailed": "Entschlüsselung oder Integritätsprüfung fehlgeschlagen. Bitte prüfen Sie den Code.",
+      "rateLimited": "Zu viele Versuche. Bitte warten Sie kurz.",
       "invalid": "Ungültiger Code oder Datei wurde bereits heruntergeladen / abgelaufen",
       "generic": "Fehler beim Herunterladen der Datei. Bitte versuchen Sie es erneut."
     }

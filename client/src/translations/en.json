@@ -1,8 +1,8 @@
 {
   "common": {
     "title": "Secure File Transfer",
-    "tagline": "One-Time Vault",
-    "subtitle": "Share or retrieve files instantly with a secure single-use key",
+    "tagline": "Zero-Knowledge Vault",
+    "subtitle": "Encrypt files in your browser with AES-256-GCM and share them via a single-use key",
     "backToHome": "← Home",
     "nav": {
       "home": "Home"
@@ -13,69 +13,91 @@
   },
   "home": {
     "features": {
-      "singleUse": "Single-Use Key",
-      "autoDelete": "Auto-Deletes in 1h",
+      "e2ee": "AES-256-GCM End-to-End Encrypted",
+      "singleUse": "Atomic Single-Use Key",
+      "autoDelete": "Auto-Wipes in 1h",
       "maxSize": "Up to 100 MB"
     },
     "upload": {
       "title": "Upload a File",
-      "description": "Drop your file into the hoop and generate an 8-character single-use transfer key.",
-      "cta": "Start Uploading"
+      "description": "Drop your file into the hoop; it is encrypted locally in your browser with a 12-character zero-knowledge key.",
+      "cta": "Start Encrypted Upload"
     },
     "download": {
       "title": "Download a File",
-      "description": "Enter the 8-character key shared with you to unlock and download the file.",
+      "description": "Enter the 12-character key shared with you to verify integrity and decrypt the file locally.",
       "cta": "Unlock with Key"
     }
   },
   "upload": {
-    "badge": "Single-Use Encrypted Drop",
+    "badge": "Zero-Knowledge AES-256-GCM",
     "title": "Upload a File",
-    "subtitle": "Drag your file into the hoop to generate a one-time download code",
+    "subtitle": "Encrypted before leaving your device — the server never sees your key, filename, or content",
     "dropzone": {
       "title": "Click to choose a file",
       "or": "or",
       "dragDrop": "drop it in the hoop",
       "dropNow": "Release to shoot!",
-      "swish": "Swish! Ready to Upload",
+      "swish": "Swish! Ready to Encrypt",
       "supports": "Supports: Images, Videos, Audio, PDF, and Documents",
       "maxSize": "Maximum file size: 100 MB"
     },
+    "passphraseToggle": "Add Extra Passphrase (Optional)",
+    "passphraseHint": "Second security factor: recipient needs both the 12-char key and this passphrase.",
+    "passphrasePlaceholder": "Enter extra passphrase (min 4 characters)",
+    "passphraseProtectedTag": "Passphrase Protected",
     "selected": "Selected",
     "type": "Type",
     "size": "Size",
-    "button": "Upload & Generate Key",
-    "uploading": "Uploading...",
-    "success": "Your file is stored! Share this single-use code with the recipient.",
+    "button": "Encrypt, Upload & Generate Key",
+    "encrypting": "Encrypting in browser...",
+    "uploading": "Uploading encrypted vault...",
+    "clientSideEncryptionNote": "File contents and filename are encrypted locally with AES-256-GCM. The key never leaves your browser.",
+    "zeroKnowledgeNote": "Only you have this key. The server cannot decrypt your file.",
+    "success": "Your file is encrypted and locked in the vault! Share this single-use key with the recipient.",
     "codeReadyTitle": "Your Single-Use Key is Ready",
     "singleUseTag": "1-Time Download",
-    "expiresHint": "Auto-deletes after 1 hour",
+    "expiresHint": "Auto-wipes after 1 hour",
     "copyCode": "Copy Code",
     "copied": "Copied!",
     "uploadAnother": "Upload Another File",
     "error": {
       "noFile": "Please select a file first",
+      "invalidType": "File type not supported. Allowed: Images, Videos, Audio, PDF, and Documents.",
+      "tooLarge": "File is too large. Maximum allowed size is 100 MB.",
+      "shortPassphrase": "Extra passphrase must be at least 4 characters.",
+      "cryptoUnavailable": "Web Crypto API requires HTTPS or localhost.",
+      "rateLimited": "Too many uploads from your IP. Please wait before trying again.",
       "serverError": "Cannot connect to server. Please check your connection."
     },
-    "code": "One-Time Key"
+    "code": "12-Character Vault Key"
   },
   "download": {
-    "badge": "One-Time Vault Access",
+    "badge": "Local AES-256-GCM Decryption",
     "title": "Download a File",
-    "subtitle": "Enter the 8-character key to unlock and retrieve your file",
+    "subtitle": "Enter the 12-character key to authenticate and decrypt your file in the browser",
     "form": {
-      "label": "8-Character Key",
+      "label": "12-Character Vault Key",
       "placeholder": "Enter your file code"
     },
     "paste": "Paste",
     "clear": "Clear",
-    "caseSensitiveHint": "Keys are case-sensitive. Files are permanently deleted after download.",
+    "cancel": "Cancel",
+    "caseSensitiveHint": "Keys are case-sensitive. The encrypted file is immediately wiped from the server once accessed.",
+    "passphraseRequiredTitle": "Extra Passphrase Required",
+    "passphraseRequiredHint": "The encrypted vault has been fetched and wiped from the server. Enter the sender's passphrase to decrypt locally.",
+    "unlockPassphraseButton": "Decrypt & Save File",
     "button": "Unlock & Download File",
-    "downloading": "Downloading...",
-    "success": "File downloaded successfully and permanently removed from the server!",
+    "downloading": "Fetching encrypted vault...",
+    "decrypting": "Decrypting with AES-256-GCM...",
+    "success": "File integrity verified, decrypted locally, and permanently wiped from the server!",
     "error": {
-      "noCode": "Please enter a code first",
-      "invalid": "Invalid code or file has already been downloaded / expired",
+      "noCode": "Please enter the full 12-character key",
+      "noPassphrase": "Please enter the extra passphrase",
+      "wrongPassphrase": "Incorrect passphrase. The encrypted file is still in memory — try again.",
+      "integrityFailed": "Decryption or integrity verification failed. Please double-check your key.",
+      "rateLimited": "Too many attempts. Please wait before trying again.",
+      "invalid": "Invalid key or file has already been downloaded / expired",
       "generic": "Error downloading file. Please try again."
     }
   }

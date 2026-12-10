@@ -210,6 +210,10 @@ function App() {
 
           {/* Trust Pills */}
           <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink-900 text-ivory text-xs font-semibold shadow-sm">
+              <ShieldCheckIcon className="w-4 h-4 text-glacier-300" />
+              {t('home.features.e2ee')}
+            </span>
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ivory/90 border border-glacier-200 text-xs font-semibold text-ink-700 shadow-sm">
               <ShieldCheckIcon className="w-4 h-4 text-glacier-600" />
               {t('home.features.singleUse')}
