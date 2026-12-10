@@ -1,57 +1,82 @@
 {
   "common": {
-    "title": "Dosya Transferi",
-    "subtitle": "Bir seçenek belirleyin",
-    "backToHome": "← Ana Sayfaya Dön",
+    "title": "Güvenli Dosya Transferi",
+    "tagline": "Tek Kullanımlık Kasa",
+    "subtitle": "Dosyalarınızı tek kullanımlık güvenli kod ile anında paylaşın veya teslim alın",
+    "backToHome": "← Ana Sayfa",
+    "nav": {
+      "home": "Ana Sayfa"
+    },
     "footer": {
       "rights": "Tüm hakları saklıdır."
     }
   },
   "home": {
+    "features": {
+      "singleUse": "Tek Kullanımlık Kod",
+      "autoDelete": "1 Saatte Otomatik Silme",
+      "maxSize": "100 MB'a Kadar"
+    },
     "upload": {
       "title": "Dosya Yükle",
-      "description": "Dosyalarınızı paylaşın"
+      "description": "Dosyanızı potaya bırakın, 8 haneli tek kullanımlık kasa kodunuzu anında oluşturun.",
+      "cta": "Yüklemeye Başla"
     },
     "download": {
       "title": "Dosya İndir",
-      "description": "Kod kullanarak paylaşılan dosyaları indirin"
+      "description": "Size paylaşılan 8 haneli kodu girin ve dosyanızı güvenle cihazınıza indirin.",
+      "cta": "Kod ile İndir"
     }
   },
   "upload": {
+    "badge": "Tek Kullanımlık Güvenli Yükleme",
     "title": "Dosya Yükle",
-    "subtitle": "Dosyalarınızı tek kullanımlık kod ile paylaşın",
+    "subtitle": "Dosyanızı potaya sürükleyip bırakın ve tek kullanımlık şifrenizi alın",
     "dropzone": {
-      "title": "Yüklemek için tıklayın",
+      "title": "Dosya seçmek için tıklayın",
       "or": "veya",
-      "dragDrop": "sürükleyip bırakın",
-      "supports": "Desteklenen formatlar: Resimler, Videolar, Ses, PDF ve Belgeler"
+      "dragDrop": "potaya sürükleyip bırakın",
+      "dropNow": "Bırakın, sayı olsun!",
+      "swish": "Sayı! Dosya Hazır",
+      "supports": "Desteklenenler: Resimler, Videolar, Ses, PDF ve Belgeler",
+      "maxSize": "Maksimum dosya boyutu: 100 MB"
     },
     "selected": "Seçilen",
     "type": "Tür",
     "size": "Boyut",
-    "button": "Dosya Yükle",
+    "button": "Dosyayı Yükle ve Kod Oluştur",
     "uploading": "Yükleniyor...",
-    "success": "Dosya başarıyla yüklendi! Bu kodu alıcıyla paylaşın.",
+    "success": "Dosyanız kasaya eklendi! Bu tek kullanımlık kodu alıcıyla paylaşın.",
+    "codeReadyTitle": "Tek Kullanımlık Şifreniz Hazır",
+    "singleUseTag": "1 Kez İndirilebilir",
+    "expiresHint": "1 saat sonra otomatik silinir",
+    "copyCode": "Kodu Kopyala",
+    "copied": "Kopyalandı!",
+    "uploadAnother": "Yeni Dosya Yükle",
     "error": {
       "noFile": "Lütfen önce bir dosya seçin",
-      "serverError": "Sunucuya bağlanılamıyor. Lütfen sunucunun 5000 portunda çalıştığından emin olun."
+      "serverError": "Sunucuya bağlanılamıyor. Lütfen bağlantınızı kontrol edin."
     },
-    "code": "Dosya kodunuz"
+    "code": "Tek Kullanımlık Şifre"
   },
   "download": {
+    "badge": "Tek Kullanımlık Kasa Erişimi",
     "title": "Dosya İndir",
-    "subtitle": "İndirmek için kodu girin",
+    "subtitle": "Paylaşılan 8 haneli şifreyi girerek dosyanızı anında teslim alın",
     "form": {
-      "label": "Kodu Girin",
+      "label": "8 Haneli Şifre",
       "placeholder": "Dosya kodunu girin"
     },
-    "button": "Dosya İndir",
+    "paste": "Yapıştır",
+    "clear": "Temizle",
+    "caseSensitiveHint": "Kod büyük/küçük harfe duyarlıdır. İndirme sonrası dosya sunucudan silinir.",
+    "button": "Kasayı Aç ve İndir",
     "downloading": "İndiriliyor...",
-    "success": "Dosya başarıyla indirildi!",
+    "success": "Dosya başarıyla indirildi ve güvenlik gereği sunucudan temizlendi!",
     "error": {
       "noCode": "Lütfen önce bir kod girin",
-      "invalid": "Geçersiz kod veya dosya zaten indirilmiş",
+      "invalid": "Geçersiz kod veya dosya zaten indirilmiş / süresi dolmuş",
       "generic": "Dosya indirilirken hata oluştu. Lütfen tekrar deneyin."
     }
   }
-} 
+}

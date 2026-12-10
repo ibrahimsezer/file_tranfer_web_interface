@@ -1,57 +1,82 @@
 {
   "common": {
-    "title": "File Transfer",
-    "subtitle": "Choose an option to continue",
-    "backToHome": "← Back to Home",
+    "title": "Secure File Transfer",
+    "tagline": "One-Time Vault",
+    "subtitle": "Share or retrieve files instantly with a secure single-use key",
+    "backToHome": "← Home",
+    "nav": {
+      "home": "Home"
+    },
     "footer": {
       "rights": "All rights reserved."
     }
   },
   "home": {
+    "features": {
+      "singleUse": "Single-Use Key",
+      "autoDelete": "Auto-Deletes in 1h",
+      "maxSize": "Up to 100 MB"
+    },
     "upload": {
       "title": "Upload a File",
-      "description": "Share your files with others"
+      "description": "Drop your file into the hoop and generate an 8-character single-use transfer key.",
+      "cta": "Start Uploading"
     },
     "download": {
       "title": "Download a File",
-      "description": "Retrieve shared files using a code"
+      "description": "Enter the 8-character key shared with you to unlock and download the file.",
+      "cta": "Unlock with Key"
     }
   },
   "upload": {
+    "badge": "Single-Use Encrypted Drop",
     "title": "Upload a File",
-    "subtitle": "Share your files with a single-use code",
+    "subtitle": "Drag your file into the hoop to generate a one-time download code",
     "dropzone": {
-      "title": "Click to upload",
+      "title": "Click to choose a file",
       "or": "or",
-      "dragDrop": "drag and drop",
-      "supports": "Supports: Images, Videos, Audio, PDF, and Documents"
+      "dragDrop": "drop it in the hoop",
+      "dropNow": "Release to shoot!",
+      "swish": "Swish! Ready to Upload",
+      "supports": "Supports: Images, Videos, Audio, PDF, and Documents",
+      "maxSize": "Maximum file size: 100 MB"
     },
     "selected": "Selected",
     "type": "Type",
     "size": "Size",
-    "button": "Upload File",
+    "button": "Upload & Generate Key",
     "uploading": "Uploading...",
-    "success": "File uploaded successfully! Share this code with the recipient.",
+    "success": "Your file is stored! Share this single-use code with the recipient.",
+    "codeReadyTitle": "Your Single-Use Key is Ready",
+    "singleUseTag": "1-Time Download",
+    "expiresHint": "Auto-deletes after 1 hour",
+    "copyCode": "Copy Code",
+    "copied": "Copied!",
+    "uploadAnother": "Upload Another File",
     "error": {
       "noFile": "Please select a file first",
-      "serverError": "Cannot connect to server. Please make sure the server is running on port 5000."
+      "serverError": "Cannot connect to server. Please check your connection."
     },
-    "code": "Your file code"
+    "code": "One-Time Key"
   },
   "download": {
+    "badge": "One-Time Vault Access",
     "title": "Download a File",
-    "subtitle": "Enter your file code to download",
+    "subtitle": "Enter the 8-character key to unlock and retrieve your file",
     "form": {
-      "label": "Enter Code",
+      "label": "8-Character Key",
       "placeholder": "Enter your file code"
     },
-    "button": "Download File",
+    "paste": "Paste",
+    "clear": "Clear",
+    "caseSensitiveHint": "Keys are case-sensitive. Files are permanently deleted after download.",
+    "button": "Unlock & Download File",
     "downloading": "Downloading...",
-    "success": "File downloaded successfully!",
+    "success": "File downloaded successfully and permanently removed from the server!",
     "error": {
       "noCode": "Please enter a code first",
-      "invalid": "Invalid code or file has already been downloaded",
+      "invalid": "Invalid code or file has already been downloaded / expired",
       "generic": "Error downloading file. Please try again."
     }
   }
-} 
+}

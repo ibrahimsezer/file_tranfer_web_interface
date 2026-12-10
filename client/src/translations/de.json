@@ -1,57 +1,82 @@
 {
   "common": {
-    "title": "Dateiübertragung",
-    "subtitle": "Wählen Sie eine Option",
-    "backToHome": "← Zurück zur Startseite",
+    "title": "Sichere Dateiübertragung",
+    "tagline": "Einmal-Tresor",
+    "subtitle": "Dateien sofort mit einem sicheren Einmalcode teilen oder abrufen",
+    "backToHome": "← Startseite",
+    "nav": {
+      "home": "Startseite"
+    },
     "footer": {
       "rights": "Alle Rechte vorbehalten."
     }
   },
   "home": {
+    "features": {
+      "singleUse": "Einmalcode",
+      "autoDelete": "Auto-Löschung nach 1 Std.",
+      "maxSize": "Bis zu 100 MB"
+    },
     "upload": {
       "title": "Datei hochladen",
-      "description": "Teilen Sie Ihre Dateien mit anderen"
+      "description": "Datei in den Korb ziehen und sofort einen 8-stelligen Einmalcode erstellen.",
+      "cta": "Hochladen starten"
     },
     "download": {
       "title": "Datei herunterladen",
-      "description": "Laden Sie geteilte Dateien mit einem Code herunter"
+      "description": "Geben Sie den 8-stelligen Code ein, um die geteilte Datei sicher abzurufen.",
+      "cta": "Mit Code abrufen"
     }
   },
   "upload": {
+    "badge": "Sicherer Einmal-Upload",
     "title": "Datei hochladen",
-    "subtitle": "Teilen Sie Ihre Dateien mit einem Einmalcode",
+    "subtitle": "Ziehen Sie Ihre Datei in den Korb, um einen Einmalcode zu erhalten",
     "dropzone": {
-      "title": "Zum Hochladen klicken",
+      "title": "Zum Auswählen klicken",
       "or": "oder",
-      "dragDrop": "per Drag & Drop ablegen",
-      "supports": "Unterstützt: Bilder, Videos, Audio, PDF und Dokumente"
+      "dragDrop": "in den Korb ziehen",
+      "dropNow": "Loslassen für den Treffer!",
+      "swish": "Treffer! Datei bereit",
+      "supports": "Unterstützt: Bilder, Videos, Audio, PDF und Dokumente",
+      "maxSize": "Maximale Dateigröße: 100 MB"
     },
     "selected": "Ausgewählt",
     "type": "Typ",
     "size": "Größe",
-    "button": "Datei hochladen",
+    "button": "Hochladen & Code erstellen",
     "uploading": "Wird hochgeladen...",
-    "success": "Datei erfolgreich hochgeladen! Teilen Sie diesen Code mit dem Empfänger.",
+    "success": "Datei erfolgreich hochgeladen! Teilen Sie diesen Einmalcode mit dem Empfänger.",
+    "codeReadyTitle": "Ihr Einmalcode ist bereit",
+    "singleUseTag": "1× herunterladbar",
+    "expiresHint": "Wird nach 1 Stunde gelöscht",
+    "copyCode": "Code kopieren",
+    "copied": "Kopiert!",
+    "uploadAnother": "Weitere Datei hochladen",
     "error": {
       "noFile": "Bitte wählen Sie zuerst eine Datei aus",
-      "serverError": "Keine Verbindung zum Server möglich. Bitte stellen Sie sicher, dass der Server auf Port 5000 läuft."
+      "serverError": "Keine Verbindung zum Server möglich. Bitte prüfen Sie Ihre Verbindung."
     },
-    "code": "Ihr Dateicode"
+    "code": "Einmalcode"
   },
   "download": {
+    "badge": "Einmal-Tresor Zugang",
     "title": "Datei herunterladen",
-    "subtitle": "Geben Sie den Code zum Herunterladen ein",
+    "subtitle": "Geben Sie den 8-stelligen Code ein, um Ihre Datei herunterzuladen",
     "form": {
-      "label": "Code eingeben",
+      "label": "8-Stelliger Code",
       "placeholder": "Geben Sie Ihren Dateicode ein"
     },
-    "button": "Datei herunterladen",
+    "paste": "Einfügen",
+    "clear": "Leeren",
+    "caseSensitiveHint": "Groß-/Kleinschreibung beachten. Nach dem Download wird die Datei gelöscht.",
+    "button": "Tresor öffnen & herunterladen",
     "downloading": "Wird heruntergeladen...",
-    "success": "Datei erfolgreich heruntergeladen!",
+    "success": "Datei erfolgreich heruntergeladen und dauerhaft vom Server entfernt!",
     "error": {
       "noCode": "Bitte geben Sie zuerst einen Code ein",
-      "invalid": "Ungültiger Code oder Datei wurde bereits heruntergeladen",
+      "invalid": "Ungültiger Code oder Datei wurde bereits heruntergeladen / abgelaufen",
       "generic": "Fehler beim Herunterladen der Datei. Bitte versuchen Sie es erneut."
     }
   }
-} 
+}

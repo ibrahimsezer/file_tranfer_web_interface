@@ -2,24 +2,175 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Reset default styles */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #1E2C36;
+    background-color: #EBF5F8;
+    background-image:
+      radial-gradient(at 15% 10%, rgba(147, 198, 212, 0.52) 0px, transparent 52%),
+      radial-gradient(at 88% 15%, rgba(110, 174, 192, 0.35) 0px, transparent 48%),
+      radial-gradient(at 50% 95%, rgba(147, 198, 212, 0.32) 0px, transparent 55%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
 }
 
-body {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  min-height: 100vh;
-  background: linear-gradient(to bottom, #f9fafb, #f3f4f6);
+/* Basketball Hoop Animations */
+@keyframes netIdleSway {
+  0%, 100% {
+    transform: skewX(0deg) scaleY(1);
+  }
+  50% {
+    transform: skewX(1.6deg) scaleY(1.015);
+  }
 }
 
-#root {
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+@keyframes netSwish {
+  0% {
+    transform: scaleX(1) scaleY(1) skewX(0deg);
+  }
+  20% {
+    transform: scaleX(1.24) scaleY(0.84) skewX(-5deg);
+  }
+  45% {
+    transform: scaleX(0.84) scaleY(1.18) skewX(7deg);
+  }
+  70% {
+    transform: scaleX(1.08) scaleY(0.95) skewX(-3deg);
+  }
+  100% {
+    transform: scaleX(1) scaleY(1) skewX(0deg);
+  }
+}
+
+@keyframes ballDunk {
+  0% {
+    transform: translate(-50%, -68px) scale(0.92) rotate(-25deg);
+    opacity: 0;
+  }
+  18% {
+    transform: translate(-50%, -46px) scale(1.06) rotate(0deg);
+    opacity: 1;
+  }
+  55% {
+    transform: translate(-50%, 6px) scale(0.94) rotate(140deg);
+    opacity: 1;
+  }
+  82% {
+    transform: translate(-50%, 58px) scale(0.86) rotate(240deg);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, 88px) scale(0.65) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes ballHoverBounce {
+  0%, 100% {
+    transform: translate(-50%, -32px) scale(1) rotate(-6deg);
+  }
+  50% {
+    transform: translate(-50%, -44px) scale(1.06) rotate(6deg);
+  }
+}
+
+@keyframes rimPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 4px rgba(229, 99, 43, 0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 14px rgba(229, 99, 43, 0.75));
+  }
+}
+
+@keyframes swishBadgePop {
+  0% {
+    transform: translate(-50%, 8px) scale(0.65);
+    opacity: 0;
+  }
+  25% {
+    transform: translate(-50%, -6px) scale(1.08);
+    opacity: 1;
+  }
+  75% {
+    transform: translate(-50%, -12px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -22px) scale(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes tilePop {
+  0% {
+    transform: translateY(10px) scale(0.88);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-net-idle {
+  transform-origin: top center;
+  animation: netIdleSway 4.2s ease-in-out infinite;
+}
+
+.animate-net-swish {
+  transform-origin: top center;
+  animation: netSwish 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-ball-dunk {
+  animation: ballDunk 0.75s cubic-bezier(0.32, 0, 0.25, 1) forwards;
+}
+
+.animate-ball-hover {
+  animation: ballHoverBounce 1.1s ease-in-out infinite;
+}
+
+.animate-rim-pulse {
+  animation: rimPulse 1.2s ease-in-out infinite;
+}
+
+.animate-swish-pop {
+  animation: swishBadgePop 1.15s ease-out forwards;
+}
+
+.animate-tile-pop {
+  animation: tilePop 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 3.5s ease-in-out infinite;
 }

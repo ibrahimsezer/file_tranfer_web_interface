@@ -15,11 +15,9 @@ const allowedOrigins = [
 ];
 
 // Configure CORS
-// Not: Production'da 'Same Origin' (aynı domain) olduğu için !origin kontrolü sayesinde çalışacaktır.
 app.use(cors({
   origin: function (origin, callback) {
-    // !origin: Postman veya Server-to-Server istekleri (veya aynı domain)
-    // allowedOrigins.indexOf(origin) !== -1: Listede izin verilen domainler
+
     if (!origin || allowedOrigins.indexOf(origin) !== -1) {
       callback(null, true);
     } else {
@@ -31,7 +29,6 @@ app.use(cors({
   credentials: true
 }));
 
-// DİKKAT: Manuel header ekleyen blok buradan SİLİNDİ (Conflict önlendi).
 
 app.use(express.json());
 
